@@ -3,8 +3,9 @@ DELIMITER $$
 
 CREATE PROCEDURE sp_GetLeverancierProductCount()
 BEGIN
-    SELECT 
-         l.Naam AS LeverancierNaam
+    SELECT
+         l.Id
+        ,l.Naam AS LeverancierNaam
         ,l.Contactpersoon
         ,l.Leveranciernummer
         ,l.Mobiel AS Telefoonnummer
@@ -18,7 +19,7 @@ BEGIN
         ,l.Contactpersoon
         ,l.Leveranciernummer
         ,l.Mobiel
-    ORDER BY l.Naam;
+    ORDER BY ProductCount DESC;  
 END$$
 
 DELIMITER ;

@@ -19,6 +19,8 @@ class LeverantController extends Controller
         $leverancier = $this->leverantModel->sp_GetLeverantieInfo($id);
         $leverant = $this->leverantModel->sp_GetLeverancierInfo($id);
 
+
+
         return view('product.leverantieInfo', [
             'title' => 'Leverings Informatie',
             'Leverancier' => $leverancier,

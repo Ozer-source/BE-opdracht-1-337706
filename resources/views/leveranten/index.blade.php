@@ -28,8 +28,7 @@
                     <th class="text-center">Leverantie nummer</th>
                     <th class="text-center">Mobiel</th>
                     <th class="text-center">Aantal verschillende producten</th>
-
-                    <th class="text-center">Verwijder</th>
+                    <th class="">Toon producten</th>
                 </thead>
                 <tbody>
                     @forelse ($leveranten as $l)
@@ -39,20 +38,21 @@
                             <td class="text-center">{{ $l->Leveranciernummer }}</td>
                             <td class="text-center">{{ $l->Telefoonnummer }}</td>
                             <td class="text-center">{{ $l->ProductCount }}</td>
-                            {{-- <td class="text-center"> 
-                                <form action="{{ route('allergeen.destroy', $allergeen->Id) }}" method="POST" 
-                                    onsubmit="return confirm('Weet je zeker dat je dit allergeen wilt verwijderen?');">
+                            <td class="item-center"> 
+                            <img src="https://img.icons8.com/?size=30&id=391&format=png&color=1847B8" alt="lol no img"/>
+                                {{-- <form action="{{ route('Leveranten.idk', $l->Id) }}" method="POST"> 
                                     @csrf
-                                    @method('DELETE')
-                                    <button type="submit" class="btn btn-danger">Doos</button>
+                                    @method('GET')
+                                    <button type="submit" class="btn btn-danger btn-sm">Allergenen Info</button>--}}
                                 </form>
-                            </td>--}}
+                            </td>
                         </tr>
                     @empty
                         <tr colspan='3'>Geen allergenen bekent</tr>
                     @endforelse
                 </tbody>
             </table>
+            <a href="/">terug</a>
         </div>
     </div>
 </body>
