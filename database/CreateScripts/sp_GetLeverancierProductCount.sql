@@ -8,7 +8,7 @@ BEGIN
         ,l.Contactpersoon
         ,l.Leveranciernummer
         ,l.Mobiel AS Telefoonnummer
-        ,COUNT(DISTINCT ppl.ProductId) AS AantalVerschillendeProducten
+        ,COUNT(DISTINCT ppl.ProductId) AS ProductCount
     FROM Leverancier l
     LEFT JOIN ProductPerLeverancier ppl
         ON l.Id = ppl.LeverancierId
