@@ -17,7 +17,7 @@ class Leveranten extends Controller
         $leveranten = $this->leverantenModel->sp_GetLeverancierProductCount();
 
         return view('leveranten.index', [
-            'title' => 'Overzicht Leveranten Jamin',
+            'title' => 'Overzicht Leveranten',
             'leveranten' => $leveranten
         ]);
         

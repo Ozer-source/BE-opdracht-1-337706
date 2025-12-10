@@ -36,7 +36,7 @@ Route::get('/product/{id}/allergenenInfo', [JaminAllergeenController::class, 'in
 
 Route::get('/product/{id}/leverantieInfo', [LeverantController::class, 'index'])->name('product.leverantieInfo');
 
-Route::get('/Leverant', [Leveranten::class, 'index'])->name('Leverant.index');
+Route::get('/Leveranten', [Leveranten::class, 'index'])->name('Leverant.index');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])

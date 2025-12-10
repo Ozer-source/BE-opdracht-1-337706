@@ -9,7 +9,7 @@
 <body>
     <div class="container d-flex justify-content-center">
 
-        <div class="col-md-8">
+        <div class="col-md-10">
 
             <h1>{{ $title }}</h1>
 
@@ -20,8 +20,6 @@
                 </div>
                 <meta http-equiv="refresh" content="3;url={{ route('allergeen.index') }}">
             @endif
-
-            <a href="{{ route('allergeen.create') }}" class="btn btn-primary my-3">Nieuwe Allergeen</a>
         
             <table class="table table-striped table-bordered align-middle shadow-sm">
                 <thead>
@@ -36,19 +34,19 @@
                 <tbody>
                     @forelse ($leveranten as $l)
                         <tr>
-                            <td>{{ $l->Naam }}</td>
+                            <td>{{ $l->LeverancierNaam }}</td>
                             <td>{{ $l->Contactpersoon }}</td>
-                            <td class="text-center">{{ $l->LeverantieNummer }}</td>
-                            <td class="text-center">{{ $l->Mobiel }}</td>
+                            <td class="text-center">{{ $l->Leveranciernummer }}</td>
+                            <td class="text-center">{{ $l->Telefoonnummer }}</td>
                             <td class="text-center">{{ $l->ProductCount }}</td>
-                            <td class="text-center">
+                            {{-- <td class="text-center"> 
                                 <form action="{{ route('allergeen.destroy', $allergeen->Id) }}" method="POST" 
                                     onsubmit="return confirm('Weet je zeker dat je dit allergeen wilt verwijderen?');">
                                     @csrf
                                     @method('DELETE')
                                     <button type="submit" class="btn btn-danger">Doos</button>
                                 </form>
-                            </td>
+                            </td>--}}
                         </tr>
                     @empty
                         <tr colspan='3'>Geen allergenen bekent</tr>
