@@ -74,6 +74,7 @@
                            name="datumEerstvolgendeLevering" 
                            class="form-control @error('datumEerstvolgendeLevering') is-invalid @enderror"
                            value="{{ old('datumEerstvolgendeLevering') }}" 
+                           min="{{ now()->format('Y-m-d') }}"
                            required>
                     @error('datumEerstvolgendeLevering')
                         <span class="invalid-feedback">{{ $message }}</span>
