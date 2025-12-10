@@ -38,12 +38,12 @@
                             <td class="text-center">{{ $l->Leveranciernummer }}</td>
                             <td class="text-center">{{ $l->Telefoonnummer }}</td>
                             <td class="text-center">{{ $l->ProductCount }}</td>
-                            <td class="item-center"> 
-                            <img src="https://img.icons8.com/?size=30&id=391&format=png&color=1847B8" alt="lol no img"/>
-                                {{-- <form action="{{ route('Leveranten.idk', $l->Id) }}" method="POST"> 
+                            <td class="text-center"> 
+
+                                <form action="{{ route('Leverant.Producten', $l->Id) }}" method="GET"> 
                                     @csrf
                                     @method('GET')
-                                    <button type="submit" class="btn btn-danger btn-sm">Allergenen Info</button>--}}
+                                    <button type="submit" class=""><img src="https://img.icons8.com/?size=30&id=391&format=png&color=1847B8" alt="lol no img"/></button>
                                 </form>
                             </td>
                         </tr>

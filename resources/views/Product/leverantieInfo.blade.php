@@ -22,11 +22,11 @@
                 </div>
                 <meta http-equiv="refresh" content="3;url={{ route('product.leverantieInfo') }}">
             @endif
-            @forelse ($Leverancier as $Leverancier)
-                Naam Leverancier: {{ $Leverancier->Naam }}
-                <br>Naam Contactpersoon: {{ $Leverancier->Contactpersoon }}
-                <br>Leveranciernummer: {{ $Leverancier->Leveranciernummer }}
-                <br>Mobiel: {{ $Leverancier->Mobiel }}
+            @forelse ($Leverancier as $l)
+                Naam Leverancier: {{ $l->Naam }}
+                <br>Naam Contactpersoon: {{ $l->Contactpersoon }}
+                <br>Leveranciernummer: {{ $l->Leveranciernummer }}
+                <br>Mobiel: {{ $l->Mobiel }}
             @empty
                 <p>Geen Leverancier gevonden.</p>
             @endforelse

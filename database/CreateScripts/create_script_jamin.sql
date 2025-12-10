@@ -325,3 +325,11 @@ VALUES
  ,(13, 1)
  ,(13, 4)
  ,(13, 5);
+
+-- Step 20:
+-- Goal: Set Winegums product as inactive (IsActief = 0)
+-- ***********************************************************
+-- Version:       Date:       Author:           Description
+-- ********       ****        *******           ***********
+-- 01             10-12-2025  Arjan de Ruijter  Set Winegums inactive
+-- ***********************************************************

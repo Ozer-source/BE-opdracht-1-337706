@@ -8,6 +8,7 @@ use App\Http\Controllers\AllergeenController;
 use App\Http\Controllers\ProductController;
 use App\Models\AllergeenModel;
 use App\Http\Controllers\Leveranten;
+use App\Http\Controllers\Producten;
 
 
 use App\Http\Controllers\LeverantController;
@@ -37,6 +38,13 @@ Route::get('/product/{id}/allergenenInfo', [JaminAllergeenController::class, 'in
 Route::get('/product/{id}/leverantieInfo', [LeverantController::class, 'index'])->name('product.leverantieInfo');
 
 Route::get('/Leveranten', [Leveranten::class, 'index'])->name('Leverant.index');
+
+Route::get('/Leveranten/{id}/Producten', [Producten::class, 'index'])->name('Leverant.Producten');
+
+Route::get('/Leveranten/{leverancierId}/Producten/{productId}/Levering', [Producten::class, 'create'])->name('Leverant.AddLevering');
+
+Route::post('/Leveranten/Producten/Levering', [Producten::class, 'store'])->name('Leverant.StoreLevering');
+
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
