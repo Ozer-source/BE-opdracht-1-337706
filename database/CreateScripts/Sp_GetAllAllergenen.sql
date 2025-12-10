@@ -1,5 +1,4 @@
 DROP PROCEDURE IF EXISTS Sp_GetAllAllergenen;
-
 DELIMITER $$
 
 CREATE PROCEDURE Sp_GetAllAllergenen()

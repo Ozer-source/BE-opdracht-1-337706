@@ -1,3 +1,4 @@
+DROP PROCEDURE IF EXISTS sp_DeleteAllergeen;
 DELIMITER $$
 
 DROP PROCEDURE IF EXISTS sp_DeleteAllergeen$$

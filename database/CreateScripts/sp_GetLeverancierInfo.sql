@@ -1,5 +1,3 @@
-use Laravel;
-
 DROP PROCEDURE IF EXISTS sp_GetLeverancierInfo;
 
 DELIMITER $$
